@@ -1,0 +1,42 @@
+# Source files (only ship dist/)
+src/
+examples/
+test/
+*.ts
+!*.d.ts
+
+# Development files
+.env
+.env.local
+.env.example
+*.log
+test-*.js
+test-*.ts
+
+# Build artifacts
+node_modules/
+.bun/
+coverage/
+
+# Development tools
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Git
+.git/
+.gitignore
+
+# Documentation source (keep README.md)
+docs/
+*.md
+!README.md
+
+# Configuration
+tsconfig.json
+bun.lock
